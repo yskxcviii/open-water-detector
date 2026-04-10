@@ -1,0 +1,11 @@
+{
+  "name": "open-water-detector",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "archiver": "^7.0.1"
+  }
+}
