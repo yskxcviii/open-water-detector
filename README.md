@@ -1,7 +1,5 @@
 # Open Water Detector
 
-( リポジトリ名: `minecraft-java-open-water-detector` )
-
 Minecraft **Java Edition** 向けのデータパックです。釣り竿の浮き ( `fishing_bobber` ) が、簡易的な **Open Water** 条件を満たしていると判断したときだけ、浮き付近に緑のキラキラ ( `happy_villager` パーティクル ) を表示します。
 
 バニラの Open Water 判定とは一部異なります ( 例: 水没ブロックや層ごとの厳密なルールは未対応 )。広い水面での目安表示向けです。
